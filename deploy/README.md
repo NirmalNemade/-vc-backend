@@ -1,8 +1,3 @@
-# LiveKit Server Deployment
+# Meet media server deployment
 
-Deployment Guides:
-
-- [Deploy to a VM](https://docs.livekit.io/deploy/vm)
-- [Deploy to Kubernetes](https://docs.livekit.io/deploy/kubernetes)
-
-Also included are Grafana charts for metrics gathered in Prometheus.
+For self-hosting guidance, see the [upstream LiveKit documentation](https://docs.livekit.io/transport/self-hosting/). This repository includes a [Grafana dashboard](./grafana/livekit-server-overview.json) for server metrics collected by Prometheus.

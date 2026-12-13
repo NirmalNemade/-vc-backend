@@ -1,4 +1,6 @@
-# Changelog
+# Upstream LiveKit server changelog
+
+These entries describe releases of the [upstream media server](https://github.com/livekit/livekit/releases).
 
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
